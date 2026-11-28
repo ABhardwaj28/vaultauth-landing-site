@@ -41,7 +41,7 @@ const columns = [
       { label: "Comparison", href: "#compare" },
       { label: "Plans & capacity", href: "#pricing" },
       { label: "Technical FAQs", href: "#faq" },
-      { label: "Identity portal", href: demoHref("/login") },
+      { label: "Portal demo", href: demoHref("/login") },
     ],
   },
 ];

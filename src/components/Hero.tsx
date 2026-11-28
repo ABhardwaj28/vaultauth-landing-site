@@ -112,7 +112,7 @@ export function Hero() {
           </p>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <a href={demoHref("/register")} className={ctaPrimaryInk}>Create free account</a>
+            <a href={demoHref("/register")} className={ctaPrimaryInk}>Try the demo</a>
             <a href={DOCS_LINK} target="_blank" rel="noreferrer" className={ctaSecondary}>See documentation</a>
           </div>
 

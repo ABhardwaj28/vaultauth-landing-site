@@ -209,8 +209,8 @@ export function Navbar() {
                 {health === "live" ? "Service healthy" : "API reference"}
               </span>
             </a>
-            <a href={demoHref("/login")} className="text-sm font-medium text-white hover:text-[#F07A26]">Sign in</a>
-            <a href={demoHref("/register")} className={ctaPrimary}>Create free account</a>
+            <a href={demoHref("/login")} className="text-sm font-medium text-white hover:text-[#F07A26]">Demo sign in</a>
+            <a href={demoHref("/register")} className={ctaPrimary}>Try demo signup</a>
           </div>
 
           <button
@@ -298,8 +298,8 @@ export function Navbar() {
             ))}
             <a href="/pricing.html" onClick={() => setMobileOpen(false)} className="block py-3.5 text-sm font-medium text-white">Pricing</a>
             <div className="mt-4 grid gap-2">
-              <a href={demoHref("/login")} className="rounded-lg border border-[#1E2838] px-5 py-3 text-center text-sm font-semibold text-white">Sign in</a>
-              <a href={demoHref("/register")} className={`${ctaPrimaryInk} text-center`}>Create free account</a>
+              <a href={demoHref("/login")} className="rounded-lg border border-[#1E2838] px-5 py-3 text-center text-sm font-semibold text-white">Demo sign in</a>
+              <a href={demoHref("/register")} className={`${ctaPrimaryInk} text-center`}>Try demo signup</a>
             </div>
           </motion.div>
         ) : null}

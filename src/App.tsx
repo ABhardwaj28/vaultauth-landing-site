@@ -126,7 +126,7 @@ export default function App() {
       </AnimatePresence>
 
       <AnimatePresence>
-        {demo ? <DemoPortal mode={demo} onExit={exitDemo} /> : null}
+        {demo ? <DemoPortal key={demo} mode={demo} onExit={exitDemo} /> : null}
       </AnimatePresence>
       </div>
     </div>

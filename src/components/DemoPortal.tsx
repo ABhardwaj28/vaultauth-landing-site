@@ -928,7 +928,7 @@ export function DemoPortal({ mode, onExit }: { mode: DemoMode; onExit: () => voi
       transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
     >
       <div ref={dialogRef} className="mx-auto flex min-h-full w-full max-w-[1400px] flex-col">
-        <header className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-[#1E2838] bg-[#060910] px-5 py-4 sm:px-8">
+        <header className="sticky top-0 z-30 flex items-center justify-between gap-4 border-b border-[#1E2838] bg-[#060910] px-5 py-4 sm:px-8">
           <div className="flex items-center gap-2.5">
             <BrandMark className="h-7 w-7" />
             <span className="font-display text-[15px] font-bold tracking-[-0.02em] text-white">VaultAuth</span>

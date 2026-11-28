@@ -372,7 +372,7 @@ export function DemoPortal({ mode, onExit }: { mode: DemoMode; onExit: () => voi
   };
 
   const renderStepRail = () => (
-    <aside className="border-b border-[#1E2838] px-5 py-6 lg:border-b-0 lg:border-r lg:px-7 lg:py-9">
+    <aside className="border-b border-[#1E2838] px-5 py-6 md:sticky md:top-[70px] md:max-h-[calc(100vh-70px)] md:self-start md:overflow-y-auto md:border-b-0 md:border-r md:px-7 md:py-9">
       <p className="font-mono text-[11px] tracking-[0.12em] text-[#94A3B8]">Demo flow</p>
       <ol className="mt-5 space-y-0">
         {STEPS.map((item, index) => {
@@ -928,7 +928,7 @@ export function DemoPortal({ mode, onExit }: { mode: DemoMode; onExit: () => voi
       transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
     >
       <div ref={dialogRef} className="mx-auto flex min-h-full w-full max-w-[1400px] flex-col">
-        <header className="sticky top-0 z-30 flex items-center justify-between gap-4 border-b border-[#1E2838] bg-[#060910] px-5 py-4 sm:px-8">
+        <header className="sticky top-0 z-30 flex items-center justify-between gap-4 border-b border-[#1E2838] bg-[#060910] px-5 py-4 sm:px-8 md:h-[70px]">
           <div className="flex items-center gap-2.5">
             <BrandMark className="h-7 w-7" />
             <span className="font-display text-[15px] font-bold tracking-[-0.02em] text-white">VaultAuth</span>
@@ -948,7 +948,7 @@ export function DemoPortal({ mode, onExit }: { mode: DemoMode; onExit: () => voi
           </div>
         </header>
 
-        <div className="grid flex-1 lg:grid-cols-[280px_minmax(0,1fr)]">
+        <div className="grid flex-1 md:grid-cols-[240px_minmax(0,1fr)] md:items-start lg:grid-cols-[280px_minmax(0,1fr)]">
           {renderStepRail()}
           <div className="min-w-0 px-5 py-8 sm:px-10 lg:py-12">
             {step === "credentials" ? renderCredentials() : null}
